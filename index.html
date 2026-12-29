@@ -26,5 +26,12 @@
     src="https://bhaktanubhuti.blogspot.com/"
     title="भक्त अनुभूति">
   </iframe>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function() {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+  </script>
 </body>
 </html>
