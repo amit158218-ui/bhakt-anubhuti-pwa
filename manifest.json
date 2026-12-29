@@ -1,0 +1,15 @@
+
+{
+  "id": "/",
+  "name": "भक्त अनुभूति",
+  "short_name": "भक्त अनुभूति",
+  "description": "भक्ति, ज्ञान और सनातन संस्कृति का दिव्य संगम।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "https://bhaktanubhuti.blogspot.com/",
+  "scope": "https://bhaktanubhuti.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17263D",
+  "theme_color": "#17263D"
+}
